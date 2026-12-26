@@ -10,7 +10,7 @@ The script generates a comprehensive analytical plot containing two main frames:
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Computes spatial coordinates derived from the analytical framework mapping $\(x = \frac{s}{\pi}(\phi + e^\phi)\) and \(r = \frac{s}{\pi}(\frac{\pi}{2} + e^\phi)\)$. It applies numerical superposition models to track surface charges over a custom observations mesh.
+* **Mathematical Foundations:** Computes spatial coordinates derived from the analytical framework mapping $\(x = \frac{s}{\pi}(\phi + e^\phi)\)$ and $\(r = \frac{s}{\pi}(\frac{\pi}{2} + e^\phi)\)$. It applies numerical superposition models to track surface charges over a custom observations mesh.
 * **Core Dependencies:** `numpy`, `matplotlib` (utilizing the `mpl_toolkits.mplot3d` extension).
 * **Execution Paradigm:** Employs the `TkAgg` rendering engine loop to support high-performance graphic presentation and interactive viewport adjustment.
 
